@@ -1,6 +1,6 @@
 # Ian Harman
 
-**Healthtech CTO and founder. I build the systems behind provider networks, eligibility, claims, and payments — and lead the teams that ship them.**
+**Applied AI building things that real people use in healthcare and finance. .**
 
 Fifteen-plus years in healthcare technology: first product manager at PerfectServe as it grew from $2M to $40M ARR, digital products for 3.5M BlueCross BlueShield members, then co-founder of [TheraMatch](https://atomandbits.com/work/theramatch/), acquired by TPN.health in 2025 ([announcement](https://tpn.health/resources/news/tpn.health-acquires-all-counseling-to-advance-behavioral-health-access-and-provider-client-matching)). I work from strategy through code: set the roadmap, run the engineering team, and build in the codebase every day.
 
@@ -51,4 +51,4 @@ Shipped, measured, and kept under control — not demos:
 
 ## Let's Talk
 
-If you are building healthcare infrastructure or applied AI and need a CTO who can audit the codebase, lead the team, and still ship, [email me](mailto:Ian@atomandbits.com) or [connect on LinkedIn](https://www.linkedin.com/in/ianjharman).
+If you are building healthcare infrastructure or applied AI, let's talk, [email me](mailto:Ian.harman@me.com) or [connect on LinkedIn](https://www.linkedin.com/in/ianjharman).
