@@ -1,6 +1,6 @@
 # Ian Harman
 
-I love a good problem. Most of mine sit where product, code, and messy real-world operations meet: how a nurse reaches a doctor at 2 a.m., how a member gets the most out of their benefits and easily understands their claim, how a person finds the right therapist, how clinicians get time back for patients, and how money moves cleanly between providers and payers.
+I love a good challenge. Most of mine sit where product, code, and messy real-world operations meet: how a nurse reaches a doctor at 2 a.m., how a member gets the most out of their benefits and easily understands their claim, how a person finds the right therapist, how clinicians get time back for patients, and how money moves cleanly between providers and payers.
 
 For 15+ years, I have worked across healthcare and payments. I was the first product manager at [PerfectServe](https://perfectserve.com) as it grew from $2M to $40M ARR, helped build the digital team at [BlueCross BlueShield of Tennessee](https://bcbst.com) serving 3.5 million members (more than doubling digital adoption and holding NPS above 60), and co-founded [TheraMatch](https://atomandbits.com/work/theramatch/), which we built on Elixir and Phoenix, signed our first 12 physician clients before outside funding, and sold to [TPN.health](https://tpn.health) in six months. At TPN, I led product and technology through a $12M raise and scaled TPN Match to $1M+ ARR and a million users across 120+ health plans in less than a year.
 
